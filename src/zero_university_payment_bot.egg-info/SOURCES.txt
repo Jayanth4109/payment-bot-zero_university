@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+src/payment_bot/__init__.py
+src/payment_bot/server.py
+src/zero_university_payment_bot.egg-info/PKG-INFO
+src/zero_university_payment_bot.egg-info/SOURCES.txt
+src/zero_university_payment_bot.egg-info/dependency_links.txt
+src/zero_university_payment_bot.egg-info/entry_points.txt
+src/zero_university_payment_bot.egg-info/requires.txt
+src/zero_university_payment_bot.egg-info/top_level.txt

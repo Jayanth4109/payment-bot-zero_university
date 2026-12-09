@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "zero-university-payment-bot"
+version = "0.1.0"
+description = "MCP payment decision server for invoice and vendor CSV datasets"
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.2,<2"]
+
+[project.scripts]
+payment-bot-mcp = "payment_bot.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

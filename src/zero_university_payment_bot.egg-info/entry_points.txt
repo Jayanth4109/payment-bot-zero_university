@@ -1,0 +1,2 @@
+[console_scripts]
+payment-bot-mcp = payment_bot.server:main
