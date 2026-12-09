@@ -1,0 +1,830 @@
+{
+  "source_file": "November Supplier Invoice Batch (120-invoice sample).json",
+  "vendor_master_file": "Payables Vendor Master.csv",
+  "model": "openrouter/free",
+  "invoice_count": 120,
+  "mismatch_count": 12,
+  "clean_count": 108,
+  "generated_at": "2026-12-09T10:47:37.945057+00:00",
+  "invoices": [
+    {
+      "invoice_id": "INV-1001",
+      "vendor_id": "V038",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1002",
+      "vendor_id": "V011",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1003",
+      "vendor_id": "V041",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1004",
+      "vendor_id": "V011",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1005",
+      "vendor_id": "V033",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1006",
+      "vendor_id": "V021",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1007",
+      "vendor_id": "V024",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1008",
+      "vendor_id": "V033",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1009",
+      "vendor_id": "V024",
+      "status": "mismatch",
+      "mismatches": [
+        {
+          "field": "remit_bank_account",
+          "expected": "present and equal to approved vendor master",
+          "actual": "different from approved vendor master"
+        },
+        {
+          "field": "remit_routing_number",
+          "expected": "present and equal to approved vendor master",
+          "actual": "different from approved vendor master"
+        },
+        {
+          "field": "bank_change_requested",
+          "expected": "no bank change request",
+          "actual": "Y"
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-1010",
+      "vendor_id": "V005",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1011",
+      "vendor_id": "V005",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1012",
+      "vendor_id": "V024",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1013",
+      "vendor_id": "V003",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1014",
+      "vendor_id": "V061",
+      "status": "mismatch",
+      "mismatches": [
+        {
+          "field": "vendor_id",
+          "expected": "exactly one vendor master record",
+          "actual": "0 records for 'V061'"
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-1015",
+      "vendor_id": "V008",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1016",
+      "vendor_id": "V029",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1017",
+      "vendor_id": "V011",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1018",
+      "vendor_id": "V019",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1019",
+      "vendor_id": "V029",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1020",
+      "vendor_id": "V003",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1021",
+      "vendor_id": "V003",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1022",
+      "vendor_id": "V008",
+      "status": "mismatch",
+      "mismatches": [
+        {
+          "field": "invoice_amount",
+          "expected": "no more than PO amount 1230.04",
+          "actual": "1404.63"
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-1023",
+      "vendor_id": "V005",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1024",
+      "vendor_id": "V024",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1025",
+      "vendor_id": "V008",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1026",
+      "vendor_id": "V044",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1027",
+      "vendor_id": "V012",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1028",
+      "vendor_id": "V003",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1029",
+      "vendor_id": "V017",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1030",
+      "vendor_id": "V044",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1031",
+      "vendor_id": "V005",
+      "status": "mismatch",
+      "mismatches": [
+        {
+          "field": "po_amount",
+          "expected": "valid numeric amount",
+          "actual": ""
+        },
+        {
+          "field": "po_number",
+          "expected": "valid PO number",
+          "actual": "",
+          "evidence": "po_number is empty string",
+          "source": "llm_review"
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-1032",
+      "vendor_id": "V044",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1033",
+      "vendor_id": "V026",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1034",
+      "vendor_id": "V038",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1035",
+      "vendor_id": "V003",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1036",
+      "vendor_id": "V029",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1037",
+      "vendor_id": "V026",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1038",
+      "vendor_id": "V012",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1039",
+      "vendor_id": "V019",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1040",
+      "vendor_id": "V008",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1041",
+      "vendor_id": "V029",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1042",
+      "vendor_id": "V038",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1043",
+      "vendor_id": "V005",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1044",
+      "vendor_id": "V041",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1045",
+      "vendor_id": "V033",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1046",
+      "vendor_id": "V017",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1047",
+      "vendor_id": "V005",
+      "status": "mismatch",
+      "mismatches": [
+        {
+          "field": "remit_bank_account",
+          "expected": "present and equal to approved vendor master",
+          "actual": "different from approved vendor master"
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-1048",
+      "vendor_id": "V011",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1049",
+      "vendor_id": "V005",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1050",
+      "vendor_id": "V019",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1051",
+      "vendor_id": "V012",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1052",
+      "vendor_id": "V044",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1053",
+      "vendor_id": "V077",
+      "status": "mismatch",
+      "mismatches": [
+        {
+          "field": "vendor_id",
+          "expected": "exactly one vendor master record",
+          "actual": "0 records for 'V077'"
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-1054",
+      "vendor_id": "V019",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1055",
+      "vendor_id": "V044",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1056",
+      "vendor_id": "V019",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1057",
+      "vendor_id": "V024",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1058",
+      "vendor_id": "V024",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1059",
+      "vendor_id": "V029",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1060",
+      "vendor_id": "V021",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1061",
+      "vendor_id": "V029",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1062",
+      "vendor_id": "V008",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1063",
+      "vendor_id": "V005",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1064",
+      "vendor_id": "V029",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1065",
+      "vendor_id": "V029",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1066",
+      "vendor_id": "V021",
+      "status": "mismatch",
+      "mismatches": [
+        {
+          "field": "invoice_amount",
+          "expected": "no more than PO amount 599.97",
+          "actual": "688.45"
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-1067",
+      "vendor_id": "V029",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1068",
+      "vendor_id": "V012",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1069",
+      "vendor_id": "V011",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1070",
+      "vendor_id": "V005",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1071",
+      "vendor_id": "V019",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1072",
+      "vendor_id": "V024",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1073",
+      "vendor_id": "V008",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1074",
+      "vendor_id": "V005",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1075",
+      "vendor_id": "V012",
+      "status": "mismatch",
+      "mismatches": [
+        {
+          "field": "po_status",
+          "expected": "open",
+          "actual": "closed"
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-1076",
+      "vendor_id": "V008",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1077",
+      "vendor_id": "V011",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1078",
+      "vendor_id": "V012",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1079",
+      "vendor_id": "V029",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1080",
+      "vendor_id": "V011",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1081",
+      "vendor_id": "V003",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1082",
+      "vendor_id": "V008",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1083",
+      "vendor_id": "V005",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1084",
+      "vendor_id": "V036",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1085",
+      "vendor_id": "V026",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1086",
+      "vendor_id": "V029",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1087",
+      "vendor_id": "V011",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1088",
+      "vendor_id": "V017",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1089",
+      "vendor_id": "V044",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1090",
+      "vendor_id": "V003",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1091",
+      "vendor_id": "V017",
+      "status": "mismatch",
+      "mismatches": [
+        {
+          "field": "remit_bank_account",
+          "expected": "present and equal to approved vendor master",
+          "actual": "different from approved vendor master"
+        },
+        {
+          "field": "remit_routing_number",
+          "expected": "present and equal to approved vendor master",
+          "actual": "different from approved vendor master"
+        },
+        {
+          "field": "bank_change_requested",
+          "expected": "no bank change request",
+          "actual": "Y"
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-1092",
+      "vendor_id": "V019",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1093",
+      "vendor_id": "V011",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1094",
+      "vendor_id": "V008",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1095",
+      "vendor_id": "V044",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1096",
+      "vendor_id": "V041",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1097",
+      "vendor_id": "V032",
+      "status": "mismatch",
+      "mismatches": [
+        {
+          "field": "vendor_status",
+          "expected": "active",
+          "actual": "suspended"
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-1098",
+      "vendor_id": "V008",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1099",
+      "vendor_id": "V024",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1100",
+      "vendor_id": "V033",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1101",
+      "vendor_id": "V029",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1102",
+      "vendor_id": "V036",
+      "status": "mismatch",
+      "mismatches": [
+        {
+          "field": "po_status",
+          "expected": "open",
+          "actual": "cancelled"
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-1103",
+      "vendor_id": "V029",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1104",
+      "vendor_id": "V021",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1105",
+      "vendor_id": "V029",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1106",
+      "vendor_id": "V017",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1107",
+      "vendor_id": "V029",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1108",
+      "vendor_id": "V041",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1109",
+      "vendor_id": "V017",
+      "status": "mismatch",
+      "mismatches": [
+        {
+          "field": "invoice_amount",
+          "expected": "no more than PO amount 5162.59",
+          "actual": "5607.06"
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-1110",
+      "vendor_id": "V021",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1111",
+      "vendor_id": "V021",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1112",
+      "vendor_id": "V036",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1113",
+      "vendor_id": "V008",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1114",
+      "vendor_id": "V029",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1115",
+      "vendor_id": "V008",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1116",
+      "vendor_id": "V019",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1117",
+      "vendor_id": "V019",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1118",
+      "vendor_id": "V012",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1119",
+      "vendor_id": "V019",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1120",
+      "vendor_id": "V017",
+      "status": "no_mismatch",
+      "mismatches": []
+    }
+  ]
+}

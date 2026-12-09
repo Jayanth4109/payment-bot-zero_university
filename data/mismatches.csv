@@ -1,0 +1,18 @@
+invoice_id,vendor_id,mismatch_field,expected,actual,source
+INV-1009,V024,remit_bank_account,present and equal to approved vendor master,different from approved vendor master,deterministic
+INV-1009,V024,remit_routing_number,present and equal to approved vendor master,different from approved vendor master,deterministic
+INV-1009,V024,bank_change_requested,no bank change request,Y,deterministic
+INV-1014,V061,vendor_id,exactly one vendor master record,0 records for 'V061',deterministic
+INV-1022,V008,invoice_amount,no more than PO amount 1230.04,1404.63,deterministic
+INV-1031,V005,po_amount,valid numeric amount,,deterministic
+INV-1031,V005,po_number,valid PO number,,llm_review
+INV-1047,V005,remit_bank_account,present and equal to approved vendor master,different from approved vendor master,deterministic
+INV-1053,V077,vendor_id,exactly one vendor master record,0 records for 'V077',deterministic
+INV-1066,V021,invoice_amount,no more than PO amount 599.97,688.45,deterministic
+INV-1075,V012,po_status,open,closed,deterministic
+INV-1091,V017,remit_bank_account,present and equal to approved vendor master,different from approved vendor master,deterministic
+INV-1091,V017,remit_routing_number,present and equal to approved vendor master,different from approved vendor master,deterministic
+INV-1091,V017,bank_change_requested,no bank change request,Y,deterministic
+INV-1097,V032,vendor_status,active,suspended,deterministic
+INV-1102,V036,po_status,open,cancelled,deterministic
+INV-1109,V017,invoice_amount,no more than PO amount 5162.59,5607.06,deterministic

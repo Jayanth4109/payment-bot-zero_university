@@ -7,10 +7,11 @@ name = "zero-university-payment-bot"
 version = "0.1.0"
 description = "MCP payment decision server for invoice and vendor CSV datasets"
 requires-python = ">=3.10"
-dependencies = ["mcp>=1.2,<2"]
+dependencies = ["mcp>=1.2,<2", "python-dotenv>=1.0,<2"]
 
 [project.scripts]
 payment-bot-mcp = "payment_bot.server:main"
+payment-bot-match = "payment_bot.matching_agent:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

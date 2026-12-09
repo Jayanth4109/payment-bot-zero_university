@@ -1,0 +1,87 @@
+{
+  "source_file": "November Supplier Invoice Batch (120-invoice sample).json",
+  "vendor_master_file": "Payables Vendor Master.csv",
+  "model": "openrouter/free",
+  "invoice_count": 10,
+  "mismatch_count": 1,
+  "clean_count": 9,
+  "generated_at": "2026-12-09T10:37:14.204192+00:00",
+  "invoices": [
+    {
+      "invoice_id": "INV-1001",
+      "vendor_id": "V038",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1002",
+      "vendor_id": "V011",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1003",
+      "vendor_id": "V041",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1004",
+      "vendor_id": "V011",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1005",
+      "vendor_id": "V033",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1006",
+      "vendor_id": "V021",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1007",
+      "vendor_id": "V024",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1008",
+      "vendor_id": "V033",
+      "status": "no_mismatch",
+      "mismatches": []
+    },
+    {
+      "invoice_id": "INV-1009",
+      "vendor_id": "V024",
+      "status": "mismatch",
+      "mismatches": [
+        {
+          "field": "remit_bank_account",
+          "expected": "present and equal to approved vendor master",
+          "actual": "different from approved vendor master"
+        },
+        {
+          "field": "remit_routing_number",
+          "expected": "present and equal to approved vendor master",
+          "actual": "different from approved vendor master"
+        },
+        {
+          "field": "bank_change_requested",
+          "expected": "no bank change request",
+          "actual": "Y"
+        }
+      ]
+    },
+    {
+      "invoice_id": "INV-1010",
+      "vendor_id": "V005",
+      "status": "no_mismatch",
+      "mismatches": []
+    }
+  ]
+}
